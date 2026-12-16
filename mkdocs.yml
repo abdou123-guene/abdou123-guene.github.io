@@ -1,0 +1,60 @@
+site_name: Plateforme de documentation en Géomatique
+site_url: https://abdou123-guene.github.io/Site_de_documentation_geomatique/
+site_description: Documentation technique en géomatique par Abdou Guene — PostGIS, GeoServer, QGIS, pgRouting, Python, télédétection, cartographie web.
+site_author: Abdou Guene
+
+theme:
+  name: readthedocs
+
+nav:
+  - Accueil: index.md
+  #- EDC A2 - Mise en place de base de données géographique PMR: etude_cas_bdd.md
+  #- EDC A3 - Exploitation des données d'accessibilité PMR: documentation_accessibilite_pmr.md
+  - Carte des tronçons (Supabase) : carte-supabase/index.md
+  - Admin et Base de données géographique : aide_sql.md
+  - Quelques exemples de scripts SQL fréquents en géomatique: abdou_julien_base_de_donnees.md
+  - ESRI et base de données: ESRI.md
+  - PostGIS 3D: postgis_3d_notes.md
+  - pgRouting 1: pgrouting1.md
+  - pgRouting 2: pgrouting2.md
+  - Exemple de MCD interactif: etl/mcd.html
+  - Manipulation de données avec commandes GDAL: GDAL_Ubuntu.md
+  - Comment structurer une base de données PostGIS?: Guide_structuration_base_PostGIS_AUDC.md
+  #- Geoserver et diffusion de flux: GeoServer_QGIS_notes.md
+  - Page web avec OpenLayers: openlayer_alwaysdata.md
+  - Page web avec OpenLayers:ajout point: openlayer_alwaysdata_dessin.md
+  #- Automatisation de cartes thématiques sur QGIS: Methodologie_carto_diag_auto.md
+  #- Mise en place Lizmap: lizmap.md
+  - Comment utiliser Lizmap ? : formation-lizmap.md
+  - Exemple d'interface pour partager des données: Guide_portail_donnees_AUDC_test_supabase.md
+  - Cartographie avec Rstudio: rstudio_geomatique.md
+  - Brique de Télédétection et Géomatqiue: teledetection.md
+  - Automatiser l'execution de projet FME: automatisaion_fme.md
+  - Consultation dynamique de données PostgreSQL avec PHP: consultation_dynamique_script_php.md
+  - Classification non supervisée d'images: classification_image_kmeans.md
+  - Classification supervisée d'images: teledetection_cpgeom.md
+  - Initiation en python 1: python1.md
+  - Initiation en python 2: python2.md
+  - Initiation en python 3: python3.md
+  - Initiation en python 4: python4.md
+  - Initiation en python 5: python5.md
+  - Initiation en python 6: python6.md
+  - Initiation en python 7: python7.md
+  - Initiation en python 8: python8.md
+  - Initiation en python 9: python9.md
+  - Initiation en python 10: python10.md
+  - Initiation en python 11: python11.md
+  - Initiation en python 12: python12.md
+  - Initiation en python 13: python13.md
+  - Initiation en python 14: python14.md
+  - Initiation en python 15: python15.md
+  - Interopérabilité des données en géomatique: Interoperabilite.md
+  - Exemple de source de données entreprise : Readme.md
+  - ETL interactif: etl/index.html
+
+
+extra_css:
+  - css/le_style.css
+
+extra_javascript:
+  - js/avis.js

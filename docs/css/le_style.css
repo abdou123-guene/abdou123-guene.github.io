@@ -1,0 +1,152 @@
+/* =========================================================
+   MISE EN PAGE
+   ========================================================= */
+
+.wy-nav-content {
+  max-width: none !important;
+  width: 100% !important;
+  padding: 24px 32px !important;
+}
+
+/* Desktop : le thème affiche la barre latérale dès 769px */
+@media screen and (min-width: 769px) {
+  .wy-nav-content-wrap {
+    margin-left: 300px !important;
+  }
+  .wy-nav-side {
+    width: 300px !important;
+  }
+}
+
+/* Mobile : le contenu prend toute la largeur */
+@media screen and (max-width: 768px) {
+  .wy-nav-content-wrap {
+    margin-left: 0 !important;
+  }
+}
+
+/* Largeur de lecture du texte, centré */
+.rst-content {
+  max-width: 1200px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* Tableaux, images, code */
+.rst-content table.docutils {
+  display: block;
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: auto;
+}
+.rst-content table.docutils th,
+.rst-content table.docutils td {
+  white-space: nowrap;
+}
+
+.rst-content img {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+.rst-content pre {
+  max-width: 100% !important;
+  overflow-x: auto;
+}
+
+/* Évite les barres de défilement horizontales parasites */
+.wy-body-for-nav {
+  overflow-x: hidden !important;
+}
+
+
+/* =========================================================
+   THÈME BLEU FONCÉ ET NOIR
+   Couleurs relevées sur la capture de référence :
+     Bleu            : #226baa  (bandeau, liens)   foncé : #1a5486
+     Noir du menu    : #272525
+     Texte du menu   : #d0d0d0
+     Section ouverte : #fbfbfb   Sous-titres : #dcdcdc
+   ========================================================= */
+
+/* ---- Bandeau du haut (titre + recherche) et barre mobile ---- */
+.wy-side-nav-search,
+.wy-nav-top {
+  background-color: #226baa !important;
+}
+.wy-side-nav-search > a,
+.wy-side-nav-search .wy-dropdown > a,
+.wy-nav-top a {
+  color: #ffffff !important;
+}
+.wy-side-nav-search input[type=text] {
+  border-color: #1a5486 !important;
+}
+
+/* ---- Barre latérale noire ---- */
+.wy-nav-side,
+.wy-side-scroll,
+.wy-menu.wy-menu-vertical {
+  background: #272525 !important;
+}
+.wy-menu-vertical a {
+  color: #d0d0d0;
+}
+.wy-menu-vertical a:hover {
+  background-color: #4a4747 !important;
+  color: #ffffff !important;
+}
+
+/* ---- Section ouverte : ligne claire, sous-titres sur fond gris ---- */
+.wy-menu-vertical li.current {
+  background: #dcdcdc !important;
+}
+.wy-menu-vertical li.toctree-l1.current > a {
+  background: #fbfbfb !important;
+  color: #272525 !important;
+  font-weight: bold;
+}
+.wy-menu-vertical li.current a {
+  color: #4a4747 !important;
+}
+.wy-menu-vertical li.toctree-l1.current > a:hover {
+  background: #fbfbfb !important;
+  color: #272525 !important;
+}
+.wy-menu-vertical li.current li > a:hover {
+  background: #c9c9c9 !important;
+  color: #272525 !important;
+}
+
+/* ---- Barre Previous / Next en bas ---- */
+.rst-versions,
+.rst-versions .rst-current-version {
+  background: #272525 !important;
+  color: #ffffff !important;
+}
+
+/* ---- Liens dans les pages ---- */
+.rst-content a {
+  color: #226baa;
+}
+.rst-content a:hover {
+  color: #1a5486;
+}
+
+
+/* =========================================================
+   BANDEAU BLEU (titre + recherche) TOUJOURS VISIBLE
+   Le script du thème fait défiler le menu jusqu'à la page en cours
+   à chaque chargement : le bandeau, qui est en haut du menu,
+   disparaissait. On l'épingle en haut de la barre latérale.
+   ========================================================= */
+.wy-side-scroll {
+  scroll-padding-top: 170px;      /* le lien de la page en cours s'arrête sous le bandeau */
+}
+.wy-side-nav-search {
+  position: sticky !important;
+  top: 0;
+  z-index: 300;
+  margin-bottom: 0 !important;
+  border-bottom: 12px solid #272525;   /* même couleur que le menu : garde l'espace sous la recherche */
+}
