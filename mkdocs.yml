@@ -8,8 +8,8 @@ theme:
 
 nav:
   - Accueil: index.md
-  #- EDC A2 - Mise en place de base de données géographique PMR: etude_cas_bdd.md
-  #- EDC A3 - Exploitation des données d'accessibilité PMR: documentation_accessibilite_pmr.md
+  - EDC A2 - Mise en place de base de données géographique PMR: etude_cas_bdd.md
+  - EDC A3 - Exploitation des données d'accessibilité PMR: documentation_accessibilite_pmr.md
   - Carte des tronçons (Supabase) : carte-supabase/index.md
   - Admin et Base de données géographique : aide_sql.md
   - Quelques exemples de scripts SQL fréquents en géomatique: abdou_julien_base_de_donnees.md
@@ -20,11 +20,11 @@ nav:
   - Exemple de MCD interactif: etl/mcd.html
   - Manipulation de données avec commandes GDAL: GDAL_Ubuntu.md
   - Comment structurer une base de données PostGIS?: Guide_structuration_base_PostGIS_AUDC.md
-  #- Geoserver et diffusion de flux: GeoServer_QGIS_notes.md
+  - Geoserver et diffusion de flux: GeoServer_QGIS_notes.md
   - Page web avec OpenLayers: openlayer_alwaysdata.md
   - Page web avec OpenLayers:ajout point: openlayer_alwaysdata_dessin.md
-  #- Automatisation de cartes thématiques sur QGIS: Methodologie_carto_diag_auto.md
-  #- Mise en place Lizmap: lizmap.md
+  - Automatisation de cartes thématiques sur QGIS: Methodologie_carto_diag_auto.md
+  - Mise en place Lizmap: lizmap.md
   - Comment utiliser Lizmap ? : formation-lizmap.md
   - Exemple d'interface pour partager des données: Guide_portail_donnees_AUDC_test_supabase.md
   - Cartographie avec Rstudio: rstudio_geomatique.md
