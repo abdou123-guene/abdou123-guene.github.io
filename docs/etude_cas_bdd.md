@@ -9,12 +9,6 @@ title: "Étude de cas n°2 - BDD Losse-en-Gelaisse"
 **CALA geom** : BARATEAU Cloé, MASTROMATTEO Lucas, GUENE Abdou Lahat, GBETEY Antoine  
 *Avril 2025*
 
-## Table des matières
-{:.no_toc}
-
-* TOC
-{:toc}
-
 ## I - Présentation du projet
 
 ### a) Commande
