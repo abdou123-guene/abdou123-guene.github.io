@@ -3,7 +3,7 @@ site_url: https://abdou123-guene.github.io/Site_de_documentation_geomatique/
 site_description: Documentation technique en géomatique par Abdou Guene — PostGIS, GeoServer, QGIS, pgRouting, Python, télédétection, cartographie web.
 site_author: Abdou Guene
 
-theme:
+theme: 
   name: readthedocs
 
 nav:
