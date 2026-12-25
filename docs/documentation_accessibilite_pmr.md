@@ -2,6 +2,10 @@
 title: "Dossier de conception technique - Accessibilité, Losse-en-Gelaisse"
 ---
 
+<p align="center">
+  <img width="742" height="1021" alt="EDC A3" src="https://github.com/user-attachments/assets/d744e45e-9820-4a59-b8d2-ba712445a32a" />
+</p>
+
 # Dossier de conception technique : exploiter des données à dominante géographique
 
 **Projet stratégique visant la conformité à la Loi d’Orientation des Mobilités (LOM)**
@@ -10,10 +14,7 @@ CP Géomaticien, évaluation activité 3 (RNCP39877BC03), organisme de formation
 Client : Communauté d’Agglomération de Losse-en-Gelaisse  
 Équipe projet (Cabinet ACMM Géomatique) : ABDI AHMED Chafii, DJIMOYEL ALLAHNDIGTA Mardochée, GUENE Abdou Lahat, MOSCA Manon
 
-<img src="images/edc_a3_fig33.png" alt="Illustration de couverture" width="220"> <img src="images/edc_a3_fig34.png" alt="Illustration de couverture" width="220"> <img src="images/edc_a3_fig35.png" alt="Illustration de couverture" width="220">
-
 ## Remerciements
-{:.no_toc}
 
 Nos remerciements s’adressent en premier lieu à la Ville d’Anglet, dont l’engagement en faveur de l’ouverture des données publiques a rendu cette étude possible. En mettant à notre disposition ses données d’accessibilité de la voirie, elle nous a offert le territoire d’expérimentation sans lequel notre méthode n’aurait pu être éprouvée.
 
@@ -24,12 +25,6 @@ Nous remercions également Limoges Métropole, et tout particulièrement Madame 
 Ce projet doit aussi beaucoup au Syndicat des Mobilités Pays Basque-Adour, à l’INSEE, ainsi qu’aux sociétés qui ont réalisé le relevé d’Anglet (ADERA, ACCECIA, AG CARTO, ARCATHEME et AXESIG), dont les données ouvertes l’ont nourri.
 
 Enfin, Madame Cécilia Leduc, responsable pédagogique, ainsi que l’équipe pédagogique de l’IDGEO, trouveront ici l’expression de notre sincère reconnaissance pour leur accompagnement et leurs conseils tout au long de ce projet.
-
-## Table des matières
-{:.no_toc}
-
-* TOC
-{:toc}
 
 ## 1. Introduction
 
