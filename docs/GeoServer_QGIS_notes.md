@@ -8,8 +8,6 @@
 
 Les **serveurs cartographiques** (ou serveurs web carto) permettent de mettre à disposition, via Internet, des données issues d'un Système d'Information Géographique (SIG). Ils servent d'intermédiaire entre les données stockées (fichiers, bases de données) et les clients qui les consomment (logiciels SIG comme QGIS, interfaces web cartographiques, etc.), sous forme de **flux** (WMS, WFS...).
 
-<img width="1919" height="918" alt="geoserver" src="https://github.com/user-attachments/assets/157308a2-12d4-4d31-85c5-ed74542aa9b5" />
-
 ### Les principaux serveurs cartographiques
 
 Ce sont des serveurs connectés en **permanence** aux données du SIG, qui fournissent ces flux de données.
@@ -115,8 +113,6 @@ Espace de travail
 
 Depuis la barre latérale de GeoServer, ajouter un **espace de travail** (workspace) qui regroupera les données d'un projet.
 
-<img width="1906" height="921" alt="creer espace tr" src="https://github.com/user-attachments/assets/e003b08f-1cc0-4ca3-8adb-4bada8888092" />
-
 ### Étape 2 — Créer un entrepôt (data store)
 
 1. Ajouter un **entrepôt** et choisir le type de source de données :
@@ -130,8 +126,6 @@ Depuis la barre latérale de GeoServer, ajouter un **espace de travail** (worksp
    - **Jeu de caractères** (ex. `UTF-8`)
 3. **Sauvegarder**.
 
-<img width="1919" height="916" alt="Capture d&#39;écran 2026-09-14 084949" src="https://github.com/user-attachments/assets/5bd7b728-778b-4c0d-8d69-f774cbd5994e" />
-
 ### Étape 3 — Publier la couche
 
 1. Depuis l'entrepôt créé, cliquer sur **Publier** en face de la ressource souhaitée.
@@ -139,15 +133,11 @@ Depuis la barre latérale de GeoServer, ajouter un **espace de travail** (worksp
 3. *(Optionnel)* Avant de sauvegarder, il est possible de **retirer ou rajouter des attributs** dans le type d'objet (feature type).
 4. **Sauvegarder** pour publier la couche.
 
-<img width="1913" height="911" alt="publier une couche" src="https://github.com/user-attachments/assets/5dc8e436-b7c5-4a10-98ba-d2200ab71684" />
-
 ### Étape 4 — Visualiser la couche publiée
 
 1. Aller dans **Prévisualisation de la couche** (menu en haut à gauche).
 2. Rechercher la couche publiée dans la liste.
 3. Cliquer sur **OpenLayers** pour l'afficher dans le navigateur.
-
-<img width="1917" height="907" alt="previsualisation" src="https://github.com/user-attachments/assets/e877d92d-91c5-4905-ac47-282d403d083a" />
 
 ### Étape 5 — Récupérer le flux pour QGIS
 
@@ -157,8 +147,6 @@ Sur la page de prévisualisation OpenLayers, copier l'**URL** affichée jusqu'à
 - Remplacer `wms` par `wfs` dans l'URL pour obtenir les données en **vectoriel** (WFS).
 
 Dans QGIS : *Couche → Ajouter une couche → Ajouter une couche WMS/WFS* → coller l'URL comme nouvelle connexion.
-
-<img width="1919" height="1035" alt="generer wms" src="https://github.com/user-attachments/assets/de2b3920-cd54-4f71-ac95-c9f8e53af577" />
 
 ---
 
@@ -171,8 +159,6 @@ Le principe est identique à un shapefile :
 3. **Sauvegarder**.
 4. Publier la couche comme décrit à l'étape 3 ci-dessus.
 
-<img width="1915" height="913" alt="k" src="https://github.com/user-attachments/assets/dfde4e94-a559-44b8-b6e4-a5e1a5ab4c75" />
-
 ---
 
 ## 6. Gérer la symbologie (styles SLD)
@@ -183,8 +169,6 @@ GeoServer permet de créer des **styles symbologiques** (format SLD) et de les a
 
 Menu **Données → Styles → Ajouter un nouveau style**, puis définir la symbologie souhaitée.
 
-<img width="1911" height="920" alt="creer style" src="https://github.com/user-attachments/assets/33ac67e2-bd97-4bdd-aa0a-5f649835cdc8" />
-
 ### Associer un style à une couche
 
 1. Aller dans la couche concernée (**Couches → [nom de la couche] → Publication**).
@@ -193,13 +177,9 @@ Menu **Données → Styles → Ajouter un nouveau style**, puis définir la symb
    - Ajouter des **styles additionnels** si besoin (liste "Styles disponibles" → "Styles sélectionnés")
 3. **Sauvegarder**.
 
-<img width="1913" height="925" alt="associer le syle couhe" src="https://github.com/user-attachments/assets/599f2581-829d-4d86-a848-b3d236976ee1" />
-
 ### Vérifier le résultat
 
 Retourner dans **Prévisualisation de la couche** pour voir le rendu avec la nouvelle symbologie appliquée.
-
-<img width="1918" height="983" alt="verifier resul" src="https://github.com/user-attachments/assets/73bb19ef-3379-4f5b-af20-366b42bc5eb0" />
 
 ---
 
@@ -230,8 +210,6 @@ en 2154                    Mettre en forme
 5. Dans GeoServer : créer un entrepôt, publier les couches, créer et affecter les styles.
 6. Tester le résultat final (prévisualisation / QGIS).
 
-<img width="1261" height="748" alt="resume" src="https://github.com/user-attachments/assets/a472a9ce-ad22-4baa-a30b-751b1ad1e91e" />
-
 ---
 
 ## 8. Sécurité — Gérer les rôles et utilisateurs
@@ -246,8 +224,6 @@ GeoServer dispose d'un module de gestion des accès : **Sécurité → Utilisate
   - **Supprimer la sélection et les associations de rôles**
 
 > 🔐 Cette section permet de contrôler qui peut **visualiser**, **modifier** ou **administrer** les espaces de travail, entrepôts et couches (droits granulaires par rôle).
-
-<img width="1906" height="917" alt="ser" src="https://github.com/user-attachments/assets/a1558b95-9808-4089-bde1-fc1e081bf3fd" />
 
 ---
 
