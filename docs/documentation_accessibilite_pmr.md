@@ -248,7 +248,7 @@ Le MNT, stocké dans `mnt.mnt_anglet`, permet d’extraire une altitude en tout 
 
 [![Figure](images/edc_a3_fig03.png)](images/edc_a3_fig03.png)
 
-[**Figure 3.2.1.1 :**](https://abdou123-guene.github.io/Site_de_documentation_geomatique/etl/index.html) [🔗](https://abdou123-guene.github.io/Site_de_documentation_geomatique/etl/index.html) [**Voir le schéma de l'ETL en plein écran**](https://abdou123-guene.github.io/Site_de_documentation_geomatique/etl/index.html)
+[**Figure 3.2.1.1 :**](https://abdou123-guene.github.io/etl/index.html) [🔗](https://abdou123-guene.github.io/etl/index.html) [**Voir le schéma de l'ETL en plein écran**](https://abdou123-guene.github.io/etl/index.html)
 
 #### 3.2.2 Télédétection des éléments urbains à partir du PCRS pour le contrôle des
 
