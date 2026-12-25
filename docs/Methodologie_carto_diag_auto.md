@@ -1,7 +1,7 @@
 
 # Méthodologie d’automatisation de cartes thématiques
 
-<!-- IMAGE A REFAIRE ![Illustration 1](images/carto_diag_01.png) ancien lien : https://github.com/user-attachments/assets/7b97e1df-297a-41c7-96bb-6fbdf795d66e --> 
+![Illustration 1](images/carto_diag_01.png) 
 
 ---
 [🔗  Documentation QGIS](https://docs.qgis.org/3.40/en/docs/about/preamble.html)  
@@ -54,7 +54,7 @@ La **Figure 3** illustre le cas où seuls les types d’**aérodromes** de l’E
 
 En revanche, la **Figure 4** montre un cas où **toutes les catégories surfaciques** sont masquées en dehors de l’entité active de l’atlas. 
 
-<!-- IMAGE A REFAIRE ![Illustration 4](images/carto_diag_04.png) ancien lien : https://github.com/user-attachments/assets/00a730ec-55f2-4285-b913-3fbadf882240 -->
+![Illustration 4](images/carto_diag_04.png)
 
 **Figure 3 :** Exemple des couches de points catégorisées 
 
@@ -158,7 +158,7 @@ L’automatisation de la **légende** semble relativement simple et ne nécessit
 Il est **idéalement recommandé** de désactiver l'option **« mise à jour automatique »** pour pouvoir ajuster manuellement les éléments de la légende (par exemple, regroupement, ajout, retrait, renommage, etc.). 
 De plus, il est aussi possible de restreindre l’affichage des éléments de la légende à **l’emprise de la carte**, ou encore de l'afficher uniquement pour l'**entité active** de l'atlas (figure 11).  
 
-<!-- IMAGE A REFAIRE ![Illustration 15](images/carto_diag_15.png) ancien lien : https://github.com/user-attachments/assets/405d10bc-17da-436e-8667-6dc1578fde91 -->
+![Illustration 15](images/carto_diag_15.png)
 
 **Figure 11 :** Automatisation de l’affichage des légendes 
 
@@ -177,7 +177,7 @@ La **figure 12** illustre un exemple d’**échelle dynamique**, configurée ave
 
 Étant donné que cette carte sera mise à jour en fonction des demandes des EPCI, il est important d’automatiser l’affichage de la date de réalisation. Cela permet de gagner du temps et d’éviter d’éventuels oublis. 
 
-<!-- IMAGE A REFAIRE ![Illustration 17](images/carto_diag_17.png) ancien lien : https://github.com/user-attachments/assets/828248a5-d294-4bcd-b140-8d7f2170e426 -->
+![Illustration 17](images/carto_diag_17.png)
 
 **Figure 13 :** Adaptation des échelles cartographiques 
 
@@ -246,13 +246,13 @@ Afficher automatiquement le logo correspondant à l’EPCI actif sur chaque page
 
 Tout d'abord, il est **idéal** d’afficher les étiquettes uniquement pour les communes de l’EPCI actif **dan**s l’atlas. Pour cela, il est nécessaire de définir un **étiquetage basé sur des règles**, en appliquant le filtre suivant : ***within ($geometry, @atlas\_geometry).***  
 
-<!-- IMAGE A REFAIRE ![Illustration 20](images/carto_diag_20.png) ancien lien : https://github.com/user-attachments/assets/26942f4a-c059-4b87-915f-5cd9b8d2abd6 -->
+![Illustration 20](images/carto_diag_20.png)
 
 **Figure 15 :** Filtrage des étiquettes selon l'atlas actif 
 
 Cependant, les étiquettes s'affichent souvent **dans des positions non optimales**, compromettant la lisibilité de la carte, même après ajustement classique des paramètres d’étiquetage (figure 14). 
 
-<!-- IMAGE A REFAIRE ![Illustration 21](images/carto_diag_21.png) ancien lien : https://github.com/user-attachments/assets/d8c6ad46-dc9d-4f12-9baa-2bec644bf2cc -->
+![Illustration 21](images/carto_diag_21.png)
 
 **Figure 16 :** La position des étiquettes sur la carte 
 
@@ -292,7 +292,7 @@ Sur la couche d’étiquettes, il est désormais possible de **définir le posit
 
 Il est important de cocher l’option **« Stocker les données dans le projet »** pour éviter des modifications non souhaitées si ces mêmes couches sont utilisées dans d’autres projets. 
 
-<!-- IMAGE A REFAIRE ![Illustration 22](images/carto_diag_22.png) ancien lien : https://github.com/user-attachments/assets/214dab45-9f96-446b-a1db-5fd76cd9be15 -->
+![Illustration 22](images/carto_diag_22.png)
 
 **Figure 17 :** Optimisation de la position des étiquettes sur la carte 
 
@@ -303,7 +303,7 @@ Ensuite, pour que l’étiquette de chaque commune se positionne correctement en
 Le même processus utilisé pour le réglage des **étiquettes** s’applique également aux **cercles proportionnels**. 
 Toutefois, dans ce cas, les ajustements de **positionnement** doivent être effectués directement dans les paramétrages **des diagrammes** (voir figure 16). Il est essentiel de définir correctement les coordonnées des cercles pour garantir une représentation claire et lisible sur la carte.  
 
-<!-- IMAGE A REFAIRE ![Illustration 23](images/carto_diag_23.png) ancien lien : https://github.com/user-attachments/assets/83d7e51a-3d5c-4f30-814d-01c9a080630c -->
+![Illustration 23](images/carto_diag_23.png)
 
 **Figure 18 :** Optimisation de la position des cercles proportionnels sur la carte 
 
@@ -326,9 +326,9 @@ Ainsi, il est **nécessaire d’ajuster les classes** en fonction du territoire 
 Pour cela, il est recommandé **d’appliquer un filtre** en amont sur toutes les couches concernées. Cette méthode est **particulièrement efficace**, car elle **limite l’affichage des données** tout en **préservant l’ensemble des informations dans la même couche**. 
 **\>** 
 
-<!-- IMAGE A REFAIRE ![Illustration 24](images/carto_diag_24.png) ancien lien : https://github.com/user-attachments/assets/08e9fc41-d8f1-4109-b194-bad957fb97df -->
+![Illustration 24](images/carto_diag_24.png)
 
-<!-- IMAGE A REFAIRE ![Illustration 25](images/carto_diag_25.png) ancien lien : https://github.com/user-attachments/assets/f4a8d4e1-cc13-4554-9359-1fb1da1f2048 -->
+![Illustration 25](images/carto_diag_25.png)
 
 **Figure 19 :** Filtrage des données selon le territoire d'intérêt 
 
@@ -349,7 +349,7 @@ Dans le cas des flux pendulaires, il est nécessaire de créer une nouvelle colo
 - Créer un nouveau champ appelé code\_racine (type texte). ○ Utilise l'expression suivante pour extraire la partie avant le tiret du champ code : 
 regexp\_substr("code", '^\[^-\]+') 
 
-<!-- IMAGE A REFAIRE ![Illustration 26](images/carto_diag_26.png) ancien lien : https://github.com/user-attachments/assets/87fc0d84-9554-4832-9941-585b17462b4c -->
+![Illustration 26](images/carto_diag_26.png)
 
 **Figure 20 :** Création de la colonne "code\_racine" pour regrouper les flux pendulaires 
 
@@ -359,7 +359,7 @@ regexp\_substr("code", '^\[^-\]+')
 
 Avant d'activer l'atlas, il est nécessaire de créer une couche regroupée à partir de la couche "Flux entrants" en utilisant la colonne `code_racine` afin d'éviter la répétition des occurrences. Ensuite, applique le filtre de l'atlas sur cette couche.  
 
-<!-- IMAGE A REFAIRE ![Illustration 27](images/carto_diag_27.png) ancien lien : https://github.com/user-attachments/assets/7aa4448f-1c73-4b5f-9ad2-26e315262bee -->
+![Illustration 27](images/carto_diag_27.png)
 
 **Figure 21 :** Activation de l’atlas à partir d’une couche regroupée par EPCI 
 
@@ -387,7 +387,7 @@ La taille des flèches est proportionnelle aux valeurs de la colonne concernée.
 
 Les lignes peuvent être créées avec ***RStudio*** ou ***Python*** à partir d’une couche polygonale des communes contenant tous les champs nécessaires (flux, code\_insee, code\_insee\_destination, etc.). Dans ce cas, l’algorithme génère les lignes en reliant les centroïdes des communes, en utilisant code\_insee comme commune source et code\_insee\_destination comme commune de destination du flux. 
 
-<!-- IMAGE A REFAIRE ![Illustration 28](images/carto_diag_28.png) ancien lien : https://github.com/user-attachments/assets/31e29172-2e69-4352-af0e-02a1b2880173 -->
+![Illustration 28](images/carto_diag_28.png)
 
 **Figure 22 :** Représentation des flux pendulaires par flèches proportionnelles 
 
@@ -395,49 +395,49 @@ Nous avons besoin d’une **couche de couverture spécifique pour l’atlas**, c
 Cette couche de couverture, utilisée uniquement pour définir les territoires (EPCI), est **stockée localement** sur l’ordinateur et **n’est pas générée automatiquement**. 
 En revanche, la couche contenant les **données de déplacement**, issue d’un fichier **SQL, Excel ou CSV**, reste **automatisée** : elle est **liée par jointure** à la couche de couverture via la colonne code\_commune. 
 
-<!-- IMAGE A REFAIRE ![Illustration 29](images/carto_diag_29.png) ancien lien : https://github.com/user-attachments/assets/367de7ab-10eb-428e-86a6-7fc28508801c -->
+![Illustration 29](images/carto_diag_29.png)
 
 **Figure 23 :** Création d’une couche de couverture pour individualiser les EPCI dans l’atlas
 
 Comme pour les autres atlas, **un filtrage est appliqué sur cette couche pour n’afficher que l’entité active**, c’est-à-dire l’EPCI en cours de génération dans l’atlas. 
 
-<!-- IMAGE A REFAIRE ![Illustration 30](images/carto_diag_30.png) ancien lien : https://github.com/user-attachments/assets/ba20586e-29bb-4ed4-9fb0-df05d7fe9e76 -->
+![Illustration 30](images/carto_diag_30.png)
 
 **Figure 24 :** Filtrage de l’entité active lors de la génération de l’atlas 
 
 On peut également appliquer une symbologie avancée en faisant **varier la taille des symboles** grâce à un symbole gradué.  
 
-<!-- IMAGE A REFAIRE ![Illustration 31](images/carto_diag_31.png) ancien lien : https://github.com/user-attachments/assets/19031368-c42c-4377-8a18-97dee1400d9b -->
+![Illustration 31](images/carto_diag_31.png)
 
 **Figure 25 :** Application d’une symbologie avancée avec symboles gradués 
 
 Il est possible d’attribuer une **taille de flèche** spécifique à chaque classe. 
 
-<!-- IMAGE A REFAIRE ![Illustration 32](images/carto_diag_32.png) ancien lien : https://github.com/user-attachments/assets/04a75ec8-0ca4-4fd4-abf9-bf6583f174d3 -->
+![Illustration 32](images/carto_diag_32.png)
 
 **Figure 26 :** Attribution de tailles de flèches spécifiques par classe 
 
 N’oublie pas ensuite de basculer vers une symbologie par ensemble de règles afin d’ajuster précisément l’atlas. 
 
-<!-- IMAGE A REFAIRE ![Illustration 33](images/carto_diag_33.png) ancien lien : https://github.com/user-attachments/assets/d81e5776-c4c3-4b5a-a320-dc763a6c1768 -->
+![Illustration 33](images/carto_diag_33.png)
 
 **Figure 27 :** Transition vers une symbologie par ensemble de règles pour un ajustement précis 
 
 Le paramétrage de la taille des flèches ci-dessous ne sera plus nécessaire. 
 
-<!-- IMAGE A REFAIRE ![Illustration 34](images/carto_diag_34.png) ancien lien : https://github.com/user-attachments/assets/659cf235-250f-41cc-a9c4-fa1b2b623a30 -->
+![Illustration 34](images/carto_diag_34.png)
 
 **Figure 28 :** Suppression du paramétrage manuel de la taille des flèches 
 
 Une fois sur la mise en page, la taille des flèches dans la légende ne correspond pas toujours à celle affichée sur la carte. Il est donc nécessaire d’ajuster manuellement la taille de chaque flèche dans la légende en personnalisant les valeurs de l’expression ci-dessous (même valeur lors de la symbolise).
 
-<!-- IMAGE A REFAIRE ![Illustration 35](images/carto_diag_35.png) ancien lien : https://github.com/user-attachments/assets/80ba2343-1258-457b-a18f-c0acb3d23ddd -->
+![Illustration 35](images/carto_diag_35.png)
 
 **Figure 29 :** Ajustement manuel de la taille des flèches dans la légende 
 
 Veillez à utiliser les mêmes valeurs que celles définies dans la symbologie pour chaque flèche. 
 
-<!-- IMAGE A REFAIRE ![Illustration 36](images/carto_diag_36.png) ancien lien : https://github.com/user-attachments/assets/804b515a-b2a2-4609-ac6c-6051160c4ac3 -->
+![Illustration 36](images/carto_diag_36.png)
 
 **Figure 30 :** Uniformisation des tailles des flèches entre symbole et légende 
 
@@ -447,7 +447,7 @@ La taille des flèches est proportionnelle aux valeurs de la colonne concernée.
 
 **NB :** Les lignes peuvent être créées avec ***RStudio*** ou ***Python*** à partir d’une couche polygonale des communes contenant tous les champs nécessaires (flux, code\_insee, code\_insee\_destination, etc.). Dans ce cas, l’algorithme génère les lignes en reliant les centroïdes des communes, en utilisant code\_insee comme commune source et code\_insee\_destination comme commune de destination du flux. 
 
-<!-- IMAGE A REFAIRE ![Illustration 37](images/carto_diag_37.png) ancien lien : https://github.com/user-attachments/assets/c2dfa26e-552d-406a-9e46-f180c4a98eb4 -->
+![Illustration 37](images/carto_diag_28.png)
 
 **Figure 31 :** Représentation des déplacements pendulaires par flèches proportionnelles 
 
@@ -455,49 +455,49 @@ Nous avons besoin d’une **couche de couverture spécifique pour l’atlas**, c
 Cette couche de couverture, utilisée uniquement pour définir les territoires (EPCI), est **stockée localement** sur l’ordinateur et **n’est pas générée automatiquement**. 
 En revanche, la couche contenant les **données de déplacement**, issue d’un fichier **SQL, Excel ou CSV**, reste **automatisée** : elle est **liée par jointure** à la couche de couverture via la colonne code\_commune. 
 
-<!-- IMAGE A REFAIRE ![Illustration 38](images/carto_diag_38.png) ancien lien : https://github.com/user-attachments/assets/bed54071-3148-4240-a5da-a4f466b3bcf6 -->
+![Illustration 38](images/carto_diag_29.png)
 
 **Figure 32 :** Création et gestion d’une couche de couverture spécifique pour l’atlas des EPCI 
 
 Comme pour les autres atlas, **un filtrage est appliqué sur cette couche pour n’afficher que l’entité active**, c’est-à-dire l’EPCI en cours de génération dans l’atlas. 
 
-<!-- IMAGE A REFAIRE ![Illustration 39](images/carto_diag_39.png) ancien lien : https://github.com/user-attachments/assets/8a7c66eb-710c-4667-b4f9-dda092f747e4 -->
+![Illustration 39](images/carto_diag_30.png)
 
 **Figure 33 :** Filtrage de la couche pour afficher l’entité active dans l’atlas 
 
 On peut également appliquer une symbologie avancée en faisant **varier la taille des symboles** grâce à un symbole gradué.  
 
-<!-- IMAGE A REFAIRE ![Illustration 40](images/carto_diag_40.png) ancien lien : https://github.com/user-attachments/assets/848a03e9-c526-4f46-8578-aa73c2f5ea79 -->
+![Illustration 40](images/carto_diag_31.png)
 
 **Figure 34 :** Application d’une symbologie graduée pour varier la taille des symboles 
 
 Il est possible d’attribuer une **taille de flèche** spécifique à chaque classe. 
 
-<!-- IMAGE A REFAIRE ![Illustration 41](images/carto_diag_41.png) ancien lien : https://github.com/user-attachments/assets/41000c25-fdab-404e-8f63-450a56612044 -->
+![Illustration 41](images/carto_diag_32.png)
 
 **Figure 35 :** Attribution de tailles de flèches spécifiques par classe 
 
 N’oublie pas ensuite de basculer vers une symbologie par ensemble de règles afin d’ajuster précisément l’atlas. 
 
-<!-- IMAGE A REFAIRE ![Illustration 42](images/carto_diag_42.png) ancien lien : https://github.com/user-attachments/assets/c54e49d5-db68-4ea7-b4dc-5d6f7895a7da -->
+![Illustration 42](images/carto_diag_33.png)
 
 **Figure 36 :** Passage à une symbologie par règles pour un ajustement précis de l’atlas 
 
 Le paramétrage de la taille des flèches ci-dessous ne sera plus nécessaire. 
 
-<!-- IMAGE A REFAIRE ![Illustration 43](images/carto_diag_43.png) ancien lien : https://github.com/user-attachments/assets/d3329ecb-0c7b-424e-b168-4cb27345c3d4 -->
+![Illustration 43](images/carto_diag_34.png)
 
 **Figure 37 :** Fin du paramétrage manuel de la taille des flèches 
 
 Une fois sur la mise en page, la taille des flèches dans la légende ne correspond pas toujours à celle affichée sur la carte. Il est donc nécessaire d’ajuster manuellement la taille de chaque flèche dans la légende en personnalisant les valeurs de l’expression ci-dessous (même valeur lors de la symbolise). 
 
-<!-- IMAGE A REFAIRE ![Illustration 44](images/carto_diag_44.png) ancien lien : https://github.com/user-attachments/assets/7fa74740-4761-4e28-b6d8-a516e1a0ac85 -->
+![Illustration 44](images/carto_diag_35.png)
 
 **Figure 38 :** Ajustement manuel des tailles des flèches dans la légende  
 
 Veillez à utiliser les mêmes valeurs que celles définies dans la symbologie pour chaque flèche. 
 
-<!-- IMAGE A REFAIRE ![Illustration 45](images/carto_diag_45.png) ancien lien : https://github.com/user-attachments/assets/6651e25b-cf44-45bc-8f36-fdf16ba204b6 -->
+![Illustration 45](images/carto_diag_36.png)
 
 **Figure 39 :** Correspondance des tailles des flèches entre symbole et légende 
 
@@ -751,40 +751,40 @@ On aura un résultat complet avec toutes les communes de la France sans filtre a
 
 ### Exemples de cartes flux
 
-<!-- IMAGE A REFAIRE ![M5_flux_domicile_travail_plus_15ans](images/carto_diag_46_M5_flux_domicile_travail_plus_15ans.png) ancien lien : https://github.com/user-attachments/assets/ecb8de43-7a0c-43e1-a12e-dc88cc4a662f -->
+![M5_flux_domicile_travail_plus_15ans](images/carto_diag_46_M5_flux_domicile_travail_plus_15ans.png)
 
-<!-- IMAGE A REFAIRE ![bis_M5_flux_domicile_travail_plus_15ans](images/carto_diag_47_bis_M5_flux_domicile_travail_plus_15ans.png) ancien lien : https://github.com/user-attachments/assets/7ac42670-8517-4eec-b8f7-3e4525c8cc86 -->
+![bis_M5_flux_domicile_travail_plus_15ans](images/carto_diag_47_bis_M5_flux_domicile_travail_plus_15ans.png)
 
 ### Exemples d'autres cartes produites lors des missions d'automatisation sur QGIS
 
-<!-- IMAGE A REFAIRE ![M1_accessibilite_generale_en_voiture_depuis_les_principales_infrastructures_de_transports](images/carto_diag_48_M1_accessibilite_generale_en_voiture_depuis_les_principales_infrastructures_de_transports.png) ancien lien : https://github.com/user-attachments/assets/3dd90abd-86e6-4c84-9af5-a12993cf3628 -->
+![M1_accessibilite_generale_en_voiture_depuis_les_principales_infrastructures_de_transports](images/carto_diag_48_M1_accessibilite_generale_en_voiture_depuis_les_principales_infrastructures_de_transports.png)
 
-<!-- IMAGE A REFAIRE ![M2_frequentation_gares](images/carto_diag_49_M2_frequentation_gares.png) ancien lien : https://github.com/user-attachments/assets/fcc712c3-1e05-48b4-a91b-cf146e73844d -->
+![M2_frequentation_gares](images/carto_diag_49_M2_frequentation_gares.png)
 
-<!-- IMAGE A REFAIRE ![M3_comptage_routie](images/carto_diag_50_M3_comptage_routie.png) ancien lien : https://github.com/user-attachments/assets/7c02c2b9-fe25-4c5a-bbf9-e928cff10376 -->
+![M3_comptage_routie](images/carto_diag_50_M3_comptage_routie.png)
 
-<!-- IMAGE A REFAIRE ![E1_evolution_des_emplois_nombre_structure_prive_public_taux_chomage](images/carto_diag_51_E1_evolution_des_emplois_nombre_structure_prive_public_taux_chomage.png) ancien lien : https://github.com/user-attachments/assets/c907bfad-3c26-4b8e-968a-5537c7053ea6 -->
+![E1_evolution_des_emplois_nombre_structure_prive_public_taux_chomage](images/carto_diag_51_E1_evolution_des_emplois_nombre_structure_prive_public_taux_chomage.png)
 
-<!-- IMAGE A REFAIRE ![E1_evolution_des_emplois_nombre_structure_prive_public_taux d'evolution emploi](images/carto_diag_52_E1_evolution_des_emplois_nombre_structure_prive_public_taux_d_evolution_emploi.png) ancien lien : https://github.com/user-attachments/assets/43132727-0e06-4fae-87b0-7964c25b1c0b -->
+![E1_evolution_des_emplois_nombre_structure_prive_public_taux d'evolution emploi](images/carto_diag_52_E1_evolution_des_emplois_nombre_structure_prive_public_taux_d_evolution_emploi.png)
 
-<!-- IMAGE A REFAIRE ![E1_Nombre et part des effectifs salariés en 2024](images/carto_diag_53_E1_Nombre_et_part_des_effectifs_salari_s_en_2024.png) ancien lien : https://github.com/user-attachments/assets/ee914335-9b99-4b04-95b6-2b9c3d95f6ae -->
+![E1_Nombre et part des effectifs salariés en 2024](images/carto_diag_53_E1_Nombre_et_part_des_effectifs_salari_s_en_2024.png)
 
-<!-- IMAGE A REFAIRE ![M4_part modale](images/carto_diag_54_M4_part_modale.png) ancien lien : https://github.com/user-attachments/assets/10c95eb6-f2f2-40e6-adc9-586c6c74f9b0 -->
+![M4_part modale](images/carto_diag_54_M4_part_modale.png)
 
-<!-- IMAGE A REFAIRE ![bis_M5_base_cc_emploi_pop_active_2022](images/carto_diag_55_bis_M5_base_cc_emploi_pop_active_2022.png) ancien lien : https://github.com/user-attachments/assets/0fe83e6e-7eee-4508-b0ac-b43c4fb0d630 -->
+![bis_M5_base_cc_emploi_pop_active_2022](images/carto_diag_55_bis_M5_base_cc_emploi_pop_active_2022.png)
 
-<!-- IMAGE A REFAIRE ![P1_evolution_habitants_sur_20_ans](images/carto_diag_56_P1_evolution_habitants_sur_20_ans.png) ancien lien : https://github.com/user-attachments/assets/fabb5d6c-19cb-475a-898d-f37c80ef52c9 -->
+![P1_evolution_habitants_sur_20_ans](images/carto_diag_56_P1_evolution_habitants_sur_20_ans.png)
 
-<!-- IMAGE A REFAIRE ![P9_densite_population](images/carto_diag_57_P9_densite_population.png) ancien lien : https://github.com/user-attachments/assets/1f27a47f-22f5-48d4-9e5f-9addf882e0ef -->
+![P9_densite_population](images/carto_diag_57_P9_densite_population.png)
 
 ### Zoom sur deux atlas cartographiques 
 
-<!-- IMAGE A REFAIRE ![Illustration 58](images/carto_diag_58.png) ancien lien : https://github.com/user-attachments/assets/4be5a620-3f74-40e0-acf3-341e3df5c557 -->
-<!-- IMAGE A REFAIRE ![Illustration 59](images/carto_diag_59.png) ancien lien : https://github.com/user-attachments/assets/cfb7dc77-6fc5-49f6-a1d9-db059b4fdae0 -->
-<!-- IMAGE A REFAIRE ![Illustration 60](images/carto_diag_60.png) ancien lien : https://github.com/user-attachments/assets/91ffec75-5e7e-46c8-a608-470835d1a017 -->
-<!-- IMAGE A REFAIRE ![Illustration 61](images/carto_diag_61.png) ancien lien : https://github.com/user-attachments/assets/280ddc67-d06c-4e09-938e-9166571fbb3d -->
-<!-- IMAGE A REFAIRE ![Illustration 62](images/carto_diag_62.png) ancien lien : https://github.com/user-attachments/assets/77edb7b6-c3c2-41a7-9868-44ad973590b9 -->
-<!-- IMAGE A REFAIRE ![Illustration 63](images/carto_diag_63.png) ancien lien : https://github.com/user-attachments/assets/3d6cfe38-d63d-4509-99a7-01ed918a0f9a -->
+![Illustration 58](images/carto_diag_58.png)
+![Illustration 59](images/carto_diag_59.png)
+![Illustration 60](images/carto_diag_60.png)
+![Illustration 61](images/carto_diag_61.png)
+![Illustration 62](images/carto_diag_62.png)
+![Illustration 63](images/carto_diag_63.png)
 
 ## Conclusion
 
