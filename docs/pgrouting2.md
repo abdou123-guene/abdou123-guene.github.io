@@ -788,11 +788,7 @@ Ce modèle QGIS permet de calculer un itinéraire entre un point de départ et u
 
 - ***En entrée, les coordonnées de départ et d’arrivée :***
 
-<img width="641" height="320" alt="1" src="https://github.com/user-attachments/assets/f314457d-e8a4-421d-9e03-e5d4e842aabb" />
-
 - ***Algorithme “Postgresql executer SQL”:***
-
-<img width="601" height="447" alt="2" src="https://github.com/user-attachments/assets/78f1afd6-1203-4193-8130-0247beecb5cd" />
 
 ```sql
 'SELECT  pgrouting.calcul_trajet(' || @x_de_dpart  || ',' || @y_de_dpart  || ','  ||   @x_arrivee|| ','  ||  @y_arrivee || ',false);'
@@ -801,16 +797,11 @@ Ce modèle QGIS permet de calculer un itinéraire entre un point de départ et u
 
 - ***Amelioration du modèle:***
 
-<img width="371" height="224" alt="3" src="https://github.com/user-attachments/assets/7b0da4db-3017-46dc-b07e-d7801c5000bd" />
-
-
 ```sql
 'SELECT  pgrouting.calcul_trajet(' ||  @xy_depart   || ',' ||  @xy_arrivee  ||  ',false);'
 ```
 
 - ***Encore mieux !***
-
-<img width="636" height="226" alt="4" src="https://github.com/user-attachments/assets/7b851c96-35ae-48aa-8b72-f5167b2fc594" />
 
 ```sql
 'SELECT  pgrouting.calcul_trajet(' ||    rtrim( @point_depart,'[EPSG:2154]') || ',' ||    rtrim( @point_arrivee,'[EPSG:2154]')   ||  ',false);'
