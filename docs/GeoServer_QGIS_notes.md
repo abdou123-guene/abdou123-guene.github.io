@@ -23,6 +23,8 @@ Les deux principaux serveurs open source sont **MapServer** et **GeoServer**. **
 
 ### Différence de conception
 
+![MapServer et GeoServer](images/geoserver_architecture.png)
+
 - **MapServer** : fonctionne comme une partie intégrante du serveur web (client web/intranet → serveur web → MapServer → WMS/WFS).
 - **GeoServer** : fonctionne comme une **servlet Java indépendante**, hébergée dans une JVM via un conteneur comme **Tomcat**, séparée du serveur web (client web/intranet → serveur web → Tomcat/JVM → GeoServer → WMS/WFS).
 
@@ -33,6 +35,8 @@ Le mode transactionnel permet à quiconque dispose d'une connexion Internet et d
 > ⚠️ **GeoServer permet de faire du transactionnel, contrairement à MapServer.**
 
 ### Serveur de tuiles et cache
+
+![Pyramide de tuiles](images/geoserver_tuiles.png)
 
 Les images sont découpées en **dalles (tuiles)** de plus en plus petites à mesure que la résolution augmente :
 - grande tuile → faible résolution
@@ -82,6 +86,8 @@ Téléchargement de GeoServer pour Mac : [docs.geoserver.org – installation OS
 
 ## 3. Organisation des données dans GeoServer
 
+![Hiérarchie GeoServer](images/geoserver_hierarchie.png)
+
 GeoServer structure les données selon une hiérarchie à trois niveaux :
 
 ```
@@ -108,6 +114,8 @@ Espace de travail
 ---
 
 ## 4. Publier une couche — étape par étape
+
+![Étapes de publication](images/geoserver_publication.png)
 
 ### Étape 1 — Créer un espace de travail
 
@@ -140,6 +148,8 @@ Depuis la barre latérale de GeoServer, ajouter un **espace de travail** (worksp
 3. Cliquer sur **OpenLayers** pour l'afficher dans le navigateur.
 
 ### Étape 5 — Récupérer le flux pour QGIS
+
+![Flux WMS et WFS](images/geoserver_flux.png)
 
 Sur la page de prévisualisation OpenLayers, copier l'**URL** affichée jusqu'à `…wms?` :
 
@@ -184,6 +194,8 @@ Retourner dans **Prévisualisation de la couche** pour voir le rendu avec la nou
 ---
 
 ## 7. Workflow complet PostgreSQL/PostGIS → QGIS → GeoServer
+
+![Workflow PostGIS, QGIS, GeoServer](images/geoserver_workflow.png)
 
 ```
 PostgreSQL/PostGIS         QGIS                      GeoServer
