@@ -3,6 +3,13 @@
 
 ![Illustration 2](images/carto_diag_01.png)
 
+/* Centrer seulement la première illustration */
+.rst-content img[src$="carto_diag_01.png"] {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 ---
 [🔗  Documentation QGIS](https://docs.qgis.org/3.40/en/docs/about/preamble.html)  
 
