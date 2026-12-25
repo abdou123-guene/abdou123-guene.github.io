@@ -3,6 +3,8 @@
 
 ## 1. Vérification et correction des géométries
 
+![Correction de géométrie](images/postgis3d_validite.png)
+
 ### Vérifier la validité
 ```sql
 SELECT (st_isvaliddetail(geom)).location
@@ -26,6 +28,8 @@ WHERE NOT st_isvalid(geom);
 
 ## 2. Géométrie 3D
 
+![Géométrie 3D](images/postgis3d_3d.png)
+
 ### Vérifier si l’objet est plan
 ```sql
 SELECT *
@@ -39,6 +43,8 @@ SELECT st_makepoint(395959.8, 6212025.3, 2400);
 ```
 
 ## 3. Import raster
+
+![Import raster](images/postgis3d_raster.png)
 
 ### Import MNT
 ```bash
@@ -57,6 +63,8 @@ raster2pgsql -s 2154 -d -C -I -l 4 -M -t 256x256 *.asc mnt_raster.mnt_bdalti | p
 
 ## 4. MNT vecteur
 
+![MNT vecteur](images/postgis3d_mnt_vecteur.png)
+
 ### Ajouter géométrie Z
 ```sql
 ALTER TABLE mnt_vecteur.altimetrie_voies
@@ -71,9 +79,13 @@ SET geomz = st_makepoint(st_x(geom), st_y(geom), altimetrie);
 
 ## 5. Orthophoto IGN WMTS
 
+![Orthophoto WMTS](images/postgis3d_wmts.png)
+
 https://data.geopf.fr/annexes/ressources/wmts/ortho.xml
 
 ## 6. Gestion LiDAR
+
+![Gestion LiDAR](images/postgis3d_lidar.png)
 
 ### Créer raster unique
 ```sql
