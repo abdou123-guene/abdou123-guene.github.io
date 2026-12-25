@@ -46,7 +46,6 @@ Copier le fichier en le nommant exercice\_cli\_copie.txt
 
 
 **Résolution de l’exercice**  
-<img width="728" height="411" alt="5" src="https://github.com/user-attachments/assets/65614c05-d696-4ca7-94ae-4babda33bdaf" />
  
 **Code:**  
 ```
@@ -72,10 +71,7 @@ idgeo@GS8:** **\~/clic$** cd /mnt/c/Users/aguene/Downloads/OGR
 idgeo@GS8: /mnt/c/Users/aguene/Downloads/OGR$**
 ``` 
 
-
 ## **Connection à une base de données PostgreSQL**
-
-<img width="909" height="774" alt="Capture d’écran 2026-03-06 165126" src="https://github.com/user-attachments/assets/e21e9b64-140a-4bc3-ad9b-6c9553d51698" />
   
 **Code:**  
 – Pour se connecter:  
