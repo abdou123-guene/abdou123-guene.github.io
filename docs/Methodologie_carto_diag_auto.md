@@ -777,14 +777,6 @@ On aura un résultat complet avec toutes les communes de la France sans filtre a
 
 ![P9_densite_population](images/carto_diag_57_P9_densite_population.png)
 
-### Zoom sur deux atlas cartographiques 
-
-![Illustration 58](images/carto_diag_58.png)
-![Illustration 59](images/carto_diag_59.png)
-![Illustration 60](images/carto_diag_60.png)
-![Illustration 61](images/carto_diag_61.png)
-![Illustration 62](images/carto_diag_62.png)
-![Illustration 63](images/carto_diag_63.png)
 
 ## Conclusion
 
