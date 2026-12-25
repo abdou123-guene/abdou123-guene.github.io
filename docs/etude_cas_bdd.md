@@ -4,7 +4,9 @@ title: "Étude de cas n°2 - BDD Losse-en-Gelaisse"
 
 # Mise en place d’une base de données à dominantes géographiques
 
-<p align="center"><img src="images/logo_cala_geom.png" alt="Logo CALA geom" width="260"></p>
+<p align="center">
+  <img width="740" height="1054" alt="EDC A2" src="https://github.com/user-attachments/assets/ad655dc4-9100-42e5-900d-e6c2dfccb280" />
+</p>
 
 **CALA geom** : BARATEAU Cloé, MASTROMATTEO Lucas, GUENE Abdou Lahat, GBETEY Antoine  
 *Avril 2025*
