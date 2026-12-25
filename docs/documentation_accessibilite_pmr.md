@@ -374,17 +374,17 @@ Tableau 4.1-1: Principaux champs de la table `geo_standards.noeud_cheminement`
 
 Tableau 4.1-2: Correspondance entre les champs des tronçons et les colonnes `source` et `target` de pgRouting
 
-Les valeurs de `source` et `target` ne sont donc pas obtenues par proximité : elles proviennent des relations attributaires entre les tronçons et les nœuds. La requête suivante vérifie que les identifiants numériques sont cohérents avec `from` et `to`. Le résultat attendu est zéro ligne ([sql](https://github.com/abdou123-guene/Site_de_documentation_geomatique/blob/main/docs/edc2/5.1.4%20Relation%20entre%20from%2C%20to%2C%20source%20et%20target.sql)).
+Les valeurs de `source` et `target` ne sont donc pas obtenues par proximité : elles proviennent des relations attributaires entre les tronçons et les nœuds. La requête suivante vérifie que les identifiants numériques sont cohérents avec `from` et `to`. Le résultat attendu est zéro ligne ([sql](https://github.com/abdou123-guene/abdou123-guene.github.io/tree/main/docs/edc2/5.1.4%20Relation%20entre%20from%2C%20to%2C%20source%20et%20target.sql)).
 
 **Contrôles de la vue pgRouting:**
 
 **Tous les tronçons sont-ils intégrés ?**
 
-La comparaison suivante permet de vérifier si tous les tronçons ont été intégrés à la vue. Une différence indique que certains tronçons ont été exclus en raison d’un identifiant, d’un nœud, d’une longueur vide, nulle ou négative, ou d’une géométrie manquante ([sql](https://github.com/abdou123-guene/Site_de_documentation_geomatique/blob/main/docs/edc2/Tous%20les%20tron%C3%A7ons%20sont-ils%20int%C3%A9gr%C3%A9s%20%3F.sql)) .
+La comparaison suivante permet de vérifier si tous les tronçons ont été intégrés à la vue. Une différence indique que certains tronçons ont été exclus en raison d’un identifiant, d’un nœud, d’une longueur vide, nulle ou négative, ou d’une géométrie manquante ([sql](https://github.com/abdou123-guene/abdou123-guene.github.io/tree/main/docs/edc2/Tous%20les%20tron%C3%A7ons%20sont-ils%20int%C3%A9gr%C3%A9s%20%3F.sql)) .
 
-**Les champs obligatoires sont-ils renseignés** ([sql](https://github.com/abdou123-guene/Site_de_documentation_geomatique/blob/main/docs/edc2/Les%20champs%20obligatoires%20sont-ils%20renseign%C3%A9s%20%3F.sql)) ?
+**Les champs obligatoires sont-ils renseignés** ([sql](https://github.com/abdou123-guene/abdou123-guene.github.io/tree/main/docs/edc2/Les%20champs%20obligatoires%20sont-ils%20renseign%C3%A9s%20%3F.sql)) ?
 
-**Les arêtes sont-elles uniques (**[sql](https://github.com/abdou123-guene/Site_de_documentation_geomatique/blob/main/docs/edc2/Les%20ar%C3%AAtes%20sont-elles%20uniques%20%3F.sql)) ?
+**Les arêtes sont-elles uniques (**[sql](https://github.com/abdou123-guene/abdou123-guene.github.io/tree/main/docs/edc2/Les%20ar%C3%AAtes%20sont-elles%20uniques%20%3F.sql)) ?
 
 **Prise en compte du sens du réseau:** Dans cette première modélisation, le réseau est considéré comme bidirectionnel :
 
@@ -395,7 +395,7 @@ Les champs `from` et `to` définissent l’orientation de référence du tronço
 - `cost` pour le parcours de `source` vers `target` ;
 - `reverse_cost` pour le parcours de `target` vers `source`. Pour l’analyse en fauteuil roulant électrique (partie 4.2), le réseau reste parcourable dans les deux sens : `cost` et `reverse_cost` sont renseignés avec la même valeur, puisque la même vitesse est appliquée à l’aller et au retour.
 
-**Test du graphe avec Dijkstra:** Une fois la vue créée et contrôlée, un premier itinéraire est calculé entre deux nœuds. Les valeurs 100 et 281 sont utilisées comme exemples et doivent correspondre à des nœuds réellement présents dans le graphe. Le résultat contient les nœuds traversés, les arêtes empruntées, le coût de chaque étape et le coût cumulé ([sql](https://github.com/abdou123-guene/Site_de_documentation_geomatique/blob/main/docs/edc2/5.1.10%20Test%20du%20graphe%20avec%20Dijkstra.sql)) .
+**Test du graphe avec Dijkstra:** Une fois la vue créée et contrôlée, un premier itinéraire est calculé entre deux nœuds. Les valeurs 100 et 281 sont utilisées comme exemples et doivent correspondre à des nœuds réellement présents dans le graphe. Le résultat contient les nœuds traversés, les arêtes empruntées, le coût de chaque étape et le coût cumulé ([sql](https://github.com/abdou123-guene/abdou123-guene.github.io/tree/main/docs/edc2/5.1.10%20Test%20du%20graphe%20avec%20Dijkstra.sql)) .
 
 [![Figure](images/edc_a3_fig05.png)](images/edc_a3_fig05.png)
 
