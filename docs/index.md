@@ -29,8 +29,8 @@
 Géomaticien - AUDC Châlons-en-Champagne  
 
 <p align="center">
-  📍 <strong>Adresse :</strong> <a href="https://www.google.com/maps/search/?api=1&query=42+place+de+la+R%C3%A9publique+51000+Ch%C3%A2lons-en-Champagne" target="_blank">23 rue Saint Dominique, 51000 Châlons-en-Champagne</a>
-  <br>
+  📍 <strong>Adresse :</strong> <a href="https://www.google.com/maps/search/?api=1&query=26+rue+Joseph-Marie+Jacquard+51000+Ch%C3%A2lons-en-Champagne" target="_blank" rel="noopener">26 rue Joseph-Marie Jacquard, 51000 Châlons-en-Champagne</a>
+</p>
   ✉️ <strong>Mail :</strong> <a href="mailto:guenelahad@gmail.com">guenelahad@gmail.com</a>
 </p>
 
