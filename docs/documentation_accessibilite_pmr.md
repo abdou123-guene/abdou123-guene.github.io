@@ -3,8 +3,8 @@ title: "Dossier de conception technique - Accessibilité, Losse-en-Gelaisse"
 ---
 
 <p align="center">
-  <img width="740" height="997" alt="EDC A3" src="https://github.com/user-attachments/assets/aabf6c29-e538-4530-8975-fc37ba9512b4" />
-</p>
+  <img src="images/EDC_A3_page_garde.png" alt="Illustration 2">
+</p>>
 
 # Dossier de conception technique : exploiter des données à dominante géographique
 
