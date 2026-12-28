@@ -27,7 +27,7 @@
 
 Lizmap n'est pas un logiciel unique, mais un ensemble de briques complémentaires qui s'articulent les unes aux autres.
 
-<img width="1536" height="1024" alt="Designer" src="https://github.com/user-attachments/assets/c5f3b2d7-0e3e-419c-8554-c0677f022f8b" />
+![Architecture de la plateforme Lizmap](images/lizmap_architecture.jpg)
 
 **Répartition simple**
 
@@ -50,7 +50,7 @@ Lizmap n'est pas un logiciel unique, mais un ensemble de briques complémentaire
 
 ## 2. Les étapes, dans l'ordre
 
-<img width="2800" height="1240" alt="etapes-deploiement" src="https://github.com/user-attachments/assets/c6006f58-d5c9-4a33-82bc-deedf9368ca5" />
+![Les étapes de mise en place](images/lizmap_etapes.jpg)
 
 ### Étape 0 - Décisions préalables
 **Durée estimée :** 1 à 2 jours de réflexion (réunion de cadrage)
@@ -149,7 +149,7 @@ Dans l'interface d'administration :
 
 Déroulé que le géomaticien appliquera au quotidien, une fois la plateforme en place :
 
-<img width="2400" height="1000" alt="publication-projet" src="https://github.com/user-attachments/assets/d921a111-8e1c-4892-abb4-a7af8038192e" />
+![Publication d’un projet QGIS](images/lizmap_publication.jpg)
 
 1. **Préparation dans QGIS** : les données proviennent de PostGIS via le fichier de service partagé, ou de fichiers référencés en chemins relatifs.
 2. **Configuration avec l'extension Lizmap** : couches, popups, outils, mise en page d'impression, filtres. L'enregistrement produit les fichiers `monprojet.qgz` et `monprojet.qgz.cfg`.
