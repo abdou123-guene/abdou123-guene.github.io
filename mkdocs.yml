@@ -17,7 +17,6 @@ nav:
   - PostGIS 3D: postgis_3d_notes.md
   - pgRouting 1: pgrouting1.md
   - pgRouting 2: pgrouting2.md
-  - Exemple de MCD interactif: etl/mcd.html
   - Manipulation de données avec commandes GDAL: GDAL_Ubuntu.md
   - Comment structurer une base de données PostGIS?: Guide_structuration_base_PostGIS_AUDC.md
   - Geoserver et diffusion de flux: GeoServer_QGIS_notes.md
@@ -51,6 +50,7 @@ nav:
   - Interopérabilité des données en géomatique: Interoperabilite.md
   - Exemple de source de données entreprise : Readme.md
   - ETL interactif: etl/index.html
+  - Exemple de MCD interactif: etl/mcd.html
 
 
 extra_css:
