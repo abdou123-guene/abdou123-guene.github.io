@@ -150,3 +150,10 @@
   margin-bottom: 0 !important;
   border-bottom: 12px solid #272525;   /* même couleur que le menu : garde l'espace sous la recherche */
 }
+
+/* ---- Images illustratives : centrées sur toutes les pages ---- */
+.rst-content [role="main"] img:not(.emojione):not(.twemoji) {
+  display: block;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
